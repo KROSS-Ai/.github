@@ -1,3 +1,5 @@
+![KROSS — Robotique bipède autonome](./assets/kross-readme-banner.png)
+
 # KROSS
 
 KROSS est une équipe de robotique qui explore la navigation autonome d’un robot humanoïde sur terrain irrégulier. Pour le Hackathon Robotique Défense du sommet Adopt AI, nous travaillons sur le Unitree G1 dans le simulateur MuJoCo.
